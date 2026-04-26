@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Mi Doctora 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background-image: url("fondo.jpg"); /* IMPORTANTE */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+}
+
+/* Oscurece el fondo */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+/* Contenido */
+.contenido {
+    position: relative;
+    color: gold;
+    text-align: center;
+    z-index: 1;
+}
+
+/* Estilo mágico */
+h1 {
+    font-size: 45px;
+    text-shadow: 0 0 10px gold, 0 0 30px orange;
+    animation: glow 2s infinite alternate;
+}
+
+p {
+    font-size: 30px;
+    text-shadow: 0 0 10px gold;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 40px orange, 0 0 60px yellow; }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="contenido">
+    <h1>⚡ MI DOCTORA ES LA MEJOR ⚡</h1>
+    <p>TE AMO DEMASIADO</p>
+    <p>AMOR DE MI VIDA 💖</p>
+</div>
+
+</body>
+</html>
